@@ -10,6 +10,8 @@
 
 ### Design
 
++ [[Example debugging scenario]]
+
 + [[Initializing the mdb]]
 + [[Concepts]]
 
