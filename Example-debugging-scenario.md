@@ -1,4 +1,23 @@
-  
+Here is a simple debugging scenario for the [Elevator Case Study](https://github.com/modelint/elevator/wiki) models.
+
+...inject
+1) UI >|| EVMAN : Stop request -> ASLEV <S1-3>
+...running
+2) EVMAN >|| UI : XFER<S1> Set destination( Floor=3 )
+3) EVMAN >|| TRANS : Cabin<S1> Go to floor( Floor=3 )
+...delay 7 sec
+...inject
+4) TRANS >|| EVMAN : Arrived at floor -> Cabin<S1>
+...running
+5) EVMAN ~|| UI, SIO : Door<S1> [ OPENING ]
+...delay 3 sec
+...inject
+6) SIO >|| EVMAN : Door opened -> Door<S1>
+...completed
+
+
+
+
 —  
   
 Let’s look at our inject action  
