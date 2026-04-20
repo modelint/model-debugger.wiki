@@ -17,11 +17,7 @@ Here is a simple debugging scenario for the [Elevator Case Study](https://github
 ...completed
 ```
 
-
-
-—  
-  
-Let’s look at our inject action  
+We start with this inject action:
   
 ```
 UI >|| EVMAN : Stop request -> ASLEV <S1-3>
