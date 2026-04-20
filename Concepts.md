@@ -1,5 +1,3 @@
-# Model Debugger Class Descriptions  
-  
 The purpose of the Model Debugger is to observe, experiment with, and detect problems in a modeled system.  
 This is  not a testing domain, though we could use it to run tests. This is analogous with code debuggers vs testing environments.  
   
