@@ -1,0 +1,1 @@
+Copyright 2022, 2023, 2025 © Leon Starr under MIT Open Source License
