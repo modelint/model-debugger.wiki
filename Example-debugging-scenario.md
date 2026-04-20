@@ -1,6 +1,6 @@
 Here is a simple debugging scenario for the [Elevator Case Study](https://github.com/modelint/elevator/wiki) models.
 
-...
+```
 ...inject
 1) UI >|| EVMAN : Stop request -> ASLEV <S1-3>
 ...running
@@ -15,7 +15,7 @@ Here is a simple debugging scenario for the [Elevator Case Study](https://github
 ...inject
 6) SIO >|| EVMAN : Door opened -> Door<S1>
 ...completed
-...
+```
 
 
 
