@@ -11,7 +11,7 @@
 
 ### Design
 
-+ [[Trace notes]]
++ [[Initializing the mdb]]
 + [[Activity population]]
 + [[Execution unit population]]
 + [[Statement switch]]
